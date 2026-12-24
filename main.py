@@ -5,6 +5,8 @@ The line: the fridge frames the cold pasta as a rescue, not a snack.
 """
 import os
 
+# Revised after a local run: twelve words, under the fifteen-word cap.
+
 TEXT = "I'm not snacking, I'm rescuing this cold pasta from becoming food waste."
 
 
